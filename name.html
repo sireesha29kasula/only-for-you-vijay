@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sending Love❤️</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            scroll-behavior: smooth;
+        }
+
+        .name {
+            width: 300px;
+            background-color: aqua;
+            text-align: center;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+
+        @media (max-width: 600px) {
+
+    body {
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .name {
+        width: 90%;
+        max-width: 320px;
+        padding: 20px 15px;
+        box-sizing: border-box;
+    }
+
+    .name h3 {
+        font-size: 21px;
+    }
+
+    .name p {
+        font-size: 15px;
+    }
+
+    .name label {
+        font-size: 14px;
+    }
+
+    .name input {
+        width: 90%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .name button {
+        margin-top: 10px;
+        padding: 8px 12px;
+    }
+}
+    </style>
+</head>
+<body>
+    <div class="name">
+        <h3>Hey Handsome 💞</h3>
+        <p>To unlock surprise letter</p>
+        <label>Type name as (Jaysiree)💕</label><br><br>
+        <input type="text" id="name" placeholder="Type here😘">
+        <button onclick="submitlove()">submit love</button>
+        <p id="msg"></p>
+    </div>
+    <script src="lovescript.js"></script>
+</body>
+</html>
